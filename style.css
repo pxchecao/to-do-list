@@ -1,0 +1,144 @@
+/* Reset e base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+
+    /* Fundo com gradiente */
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+
+}
+
+
+/* Container */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+/* Entrada + botão */
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Campo de texto */
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #6366f1;
+    outline: none;
+}
+
+/* Botão de adicionar */
+button.add-btn {
+    background-color: #10b981; /* verde-água */
+    color: white;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+button.add-btn:hover {
+    background-color: #059669;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Tarefa */
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 6px;
+    border-bottom: 1px solid #e5e7eb;
+    transition: background-color 0.2s;
+}
+
+li:hover {
+    background-color: #f9fafb;
+}
+
+/* Tarefa concluída */
+li.completed {
+    text-decoration: line-through;
+    color: #9ca3af;
+    font-style: italic;
+    background-color: #e5e7eb;
+}
+
+/* Botão de remover */
+.remove-btn {
+    background-color: #ef4444; /* vermelho */
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.remove-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Mensagem de aviso opcional */
+.message {
+    text-align: center;
+    margin-top: 15px;
+    color: #ef4444;
+    font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+    }
+
+    .input-container {
+        flex-direction: column;
+    }
+
+    .input-container input,
+    .input-container .add-btn {
+        width: 100%;
+    }
+
+    .input-container .add-btn {
+        margin-top: 10px;
+    }
+}
