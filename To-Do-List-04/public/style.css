@@ -1,86 +1,144 @@
+/* Reset e base */
 body {
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background-color: #f0f0f0;
     margin: 0;
+
+    /* Fundo com gradiente */
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+
 }
 
 
-.container{
-    background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-    width: 300px
+/* Container */
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
 }
 
-
+/* Título */
 h1 {
     text-align: center;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    font-size: 24px;
 }
 
-
-.input-container{
+/* Entrada + botão */
+.input-container {
     display: flex;
+    gap: 10px;
     margin-bottom: 20px;
 }
 
-
-input {
+/* Campo de texto */
+input[type="text"] {
     flex: 1;
     padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border 0.3s;
 }
 
+input[type="text"]:focus {
+    border-color: #6366f1;
+    outline: none;
+}
 
-button {
-    padding: 10px;
-    border: none;
-    background: #28a745;
+/* Botão de adicionar */
+button.add-btn {
+    background-color: #10b981; /* verde-água */
     color: white;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
     cursor: pointer;
-    border-radius: 4px;
-    margin-left: 10px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
 }
 
-
-button:hover {
-    background: #1a672b;
+button.add-btn:hover {
+    background-color: #059669;
 }
 
-
+/* Lista */
 ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
-
+/* Tarefa */
 li {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px;
-    border-bottom: 1px solid #ccc;
+    padding: 10px 6px;
+    border-bottom: 1px solid #e5e7eb;
+    transition: background-color 0.2s;
 }
 
-li.completed{
+li:hover {
+    background-color: #f9fafb;
+}
+
+/* Tarefa concluída */
+li.completed {
     text-decoration: line-through;
-    color: #777;
+    color: #9ca3af;
+    font-style: italic;
+    background-color: #e5e7eb;
 }
 
-.remove-btn{
-    background: #dc3545;
-    border: none;
-    padding: 5px 10px;
+/* Botão de remover */
+.remove-btn {
+    background-color: #ef4444; /* vermelho */
     color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
     cursor: pointer;
-    border-radius: 4px;
+    transition: background-color 0.2s ease;
 }
 
-.remove-btn:hover{
-    background: #941c28;
+.remove-btn:hover {
+    background-color: #b91c1c;
+}
+
+/* Mensagem de aviso opcional */
+.message {
+    text-align: center;
+    margin-top: 15px;
+    color: #ef4444;
+    font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .container {
+        width: 90%;
+    }
+
+    .input-container {
+        flex-direction: column;
+    }
+
+    .input-container input,
+    .input-container .add-btn {
+        width: 100%;
+    }
+
+    .input-container .add-btn {
+        margin-top: 10px;
+    }
 }
